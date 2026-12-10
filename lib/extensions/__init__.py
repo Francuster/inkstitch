@@ -17,6 +17,7 @@ from .cross_stitch_assistant import CrossStitchAssistant
 from .cut_satin import CutSatin
 from .cutwork_segmentation import CutworkSegmentation
 from .density_map import DensityMap
+from .digitize_trace import DigitizeTrace
 from .display_stacking_order import DisplayStackingOrder
 from .duplicate_params import DuplicateParams
 from .element_info import ElementInfo
@@ -97,6 +98,7 @@ extensions = [
     CutSatin,
     CutworkSegmentation,
     DensityMap,
+    DigitizeTrace,
     DisplayStackingOrder,
     DuplicateParams,
     ElementInfo,
